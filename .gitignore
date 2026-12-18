@@ -1,0 +1,4 @@
+# Jupyter Notebook temporary and generated files
+.ipynb_checkpoints/
+.virtual_documents/
+*.nbconvert.ipynb
