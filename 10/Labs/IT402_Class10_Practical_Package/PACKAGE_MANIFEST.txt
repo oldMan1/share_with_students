@@ -1,0 +1,60 @@
+IT 402 CLASS X - CLASSROOM PRACTICAL PACKAGE
+Scope: Chapters 1-7 from the uploaded Labs archive
+Native LibreOffice formats used for editable office files.
+
+FILES:
+CLASSROOM_DEPLOYMENT_NOTES.odt
+Chapter 1 - Introduction to Styles/SOURCE_FILES/documentation.odt
+Chapter 1 - Introduction to Styles/SOURCE_FILES/noise.odt
+Chapter 1 - Introduction to Styles/SOURCE_FILES/report_target_reference.odt
+Chapter 1 - Introduction to Styles/SOURCE_FILES/report_unstyled.odt
+Chapter 1 - Introduction to Styles/SOURCE_FILES/style_source_document.odt
+Chapter 1 - Introduction to Styles/STUDENT_GUIDE_CH1.odt
+Chapter 1 - Introduction to Styles/TEACHER_CHECK_CH1.odt
+Chapter 2 - Working with Images/SOURCE_FILES/documentation.odt
+Chapter 2 - Working with Images/SOURCE_FILES/family_starter.odt
+Chapter 2 - Working with Images/SOURCE_FILES/flowchart_reference.png
+Chapter 2 - Working with Images/SOURCE_FILES/image_practice.png
+Chapter 2 - Working with Images/SOURCE_FILES/noise.odt
+Chapter 2 - Working with Images/SOURCE_FILES/typewriter.odt
+Chapter 2 - Working with Images/SOURCE_FILES/typewriter_practice.png
+Chapter 2 - Working with Images/STUDENT_GUIDE_CH2.odt
+Chapter 2 - Working with Images/TEACHER_CHECK_CH2.odt
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/local_template_for_import.odt
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/local_template_for_import.ott
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/review_edited.odt
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/review_original.odt
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/template_source.odt
+Chapter 3 - Advanced Features of Writer/SOURCE_FILES/toc_practice.odt
+Chapter 3 - Advanced Features of Writer/STUDENT_GUIDE_CH3.odt
+Chapter 3 - Advanced Features of Writer/TEACHER_CHECK_CH3.odt
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/CH4_PRACTICAL.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/GURDEEP_LOAN.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/POWER_MOTORS_CONSOLIDATION.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/SOURCE_FILES/Branch_1.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/SOURCE_FILES/Branch_2.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/SOURCE_FILES/Branch_3.ods
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/STUDENT_GUIDE_CH4.odt
+Chapter 4 - Analyse Data using Scenarios and Goal Seek/TEACHER_CHECK_CH4.odt
+Chapter 5 - Using Macros in Spreadsheet/CH5_MACRO_PRACTICAL.ods
+Chapter 5 - Using Macros in Spreadsheet/STUDENT_GUIDE_CH5.odt
+Chapter 5 - Using Macros in Spreadsheet/TEACHER_CHECK_CH5.odt
+Chapter 6 - Linking Spreadsheet Data/CH6_EXTERNAL_DATA.ods
+Chapter 6 - Linking Spreadsheet Data/CH6_MULTIPLE_SHEETS.ods
+Chapter 6 - Linking Spreadsheet Data/SOURCE_FILES/Result-X-A.ods
+Chapter 6 - Linking Spreadsheet Data/SOURCE_FILES/Result-X-B.ods
+Chapter 6 - Linking Spreadsheet Data/SOURCE_FILES/Result_Analysis.ods
+Chapter 6 - Linking Spreadsheet Data/SOURCE_FILES/StudentData.odb
+Chapter 6 - Linking Spreadsheet Data/SOURCE_FILES/external_data.html
+Chapter 6 - Linking Spreadsheet Data/STUDENT_GUIDE_CH6.odt
+Chapter 6 - Linking Spreadsheet Data/TEACHER_CHECK_CH6.odt
+Chapter 7 - Share and Review a Spreadsheet/SOURCE_FILES/Assignments.ods
+Chapter 7 - Share and Review a Spreadsheet/SOURCE_FILES/Cricket_Budget.ods
+Chapter 7 - Share and Review a Spreadsheet/SOURCE_FILES/Test.ods
+Chapter 7 - Share and Review a Spreadsheet/SOURCE_FILES/Test_Compare.ods
+Chapter 7 - Share and Review a Spreadsheet/STUDENT_GUIDE_CH7.odt
+Chapter 7 - Share and Review a Spreadsheet/TEACHER_CHECK_CH7.odt
+PACKAGE_MANIFEST.txt
+README_FIRST.odt
+TEACHER_MASTER_CHECKLIST.odt
+WHAT_WAS_FIXED.odt
