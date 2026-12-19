@@ -2,3 +2,5 @@
 .ipynb_checkpoints/
 .virtual_documents/
 *.nbconvert.ipynb
+out.txt
+*.dat
