@@ -3,6 +3,9 @@
 -- Select your assigned database before executing these queries.
 -- Execute the queries in sequence, preferably one at a time.
 
+
+
+
 -- Q1. Create a STUDENT table with suitable attributes and a primary key.
 CREATE TABLE STUDENT (
     RollNo INT PRIMARY KEY,
