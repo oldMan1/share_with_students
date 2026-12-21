@@ -4,3 +4,4 @@
 *.nbconvert.ipynb
 out.txt
 *.dat
+/option_*/
